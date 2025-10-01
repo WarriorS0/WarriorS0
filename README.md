@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Hey 👋
+### 💻 **Polytech Grenoble** student
+### Not very active on GitHub for the moment
 <!--
 **WarriorS0/WarriorS0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
